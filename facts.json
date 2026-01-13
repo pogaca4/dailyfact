@@ -1,0 +1,23 @@
+{
+  "academic": [
+    {
+      "title": "Brain Energy Usage",
+      "text": "The human brain uses about 20% of the body’s total energy.",
+      "source": "Nature Neuroscience"
+    }
+  ],
+  "fun": [
+    {
+      "title": "Banana DNA",
+      "text": "Humans share about 60% of their DNA with bananas.",
+      "source": "Genome Research"
+    }
+  ],
+  "smart": [
+    {
+      "title": "Cleopatra Timeline",
+      "text": "Cleopatra lived closer in time to the Moon landing than to the pyramids.",
+      "source": "British Museum"
+    }
+  ]
+}
